@@ -10,7 +10,6 @@ class Harmonic_progress{
         n=sc.nextInt();
         for(int i=1;i<=n;i++){
             sum+=1.0/i;
-
         }
         System.out.println("Sum is:"+sum);
     }
